@@ -1,5 +1,297 @@
 [
   {
+    "week": 49,
+    "books": [
+      {
+        "date": "12/03",
+        "title": "不受傷創業",
+        "originalTitle": "Why Startups Fail A New Roadmap for Entrepreneurial Success",
+        "author": "湯姆‧艾森曼",
+        "description": "哈佛商學院的6堂必修課，幫助新創企業避開失敗陷阱，建立穩定獲利的成功事業。從這些企業失敗的模式中建立實用的思考框架，並提供許多策略與技巧，就算企業無法快速壯大，也能毫髮無傷的從中習得寶貴經驗。",
+        "url": "https://www.kobo.com/tw/zh/ebook/a7gZjaFS-TK6b6Ktw9Q-FA",
+        "coverUrl": "https://cdn.kobo.com/book-images/c51b9c9d-e694-4ff9-949c-ccda6b41ed2e/1200/1200/False/a7gZjaFS-TK6b6Ktw9Q-FA.jpg",
+        "originalPrice": 413,
+        "koboRating": 5,
+        "koboRatingCount": 2,
+        "isbn": "9789865254162",
+        "readmoo": {
+          "rating": 4.6,
+          "ratingCount": 8,
+          "url": "https://readmoo.com/book/210210895000101"
+        },
+        "books": {
+          "rating": 4.5,
+          "ratingCount": 1,
+          "url": "https://www.books.com.tw/products/E050118200"
+        },
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/59803515",
+          "enAuthor": "MegaPrint"
+        },
+        "amazon": {
+          "rating": 5,
+          "ratingCount": 8,
+          "url": "https://www.amazon.com/dp/B0CTPTD2TG"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/04",
+        "title": "Peopleware：腦力密集產業的人才管理之道（經典紀念版）",
+        "originalTitle": "Peopleware: Productive Projects and Teams, 3rd Edition",
+        "author": "湯姆‧狄馬克",
+        "description": "如何真正發揮人才的力量、凝聚高生產力的團隊，這本書做了最佳建議。對於今天越來越重要的知識型產業、創意產業，這本書都值得參考。使你的專案、生產力，都能有效提升，對於管理者來說，每年都應該重讀一次。",
+        "url": "https://www.kobo.com/tw/zh/ebook/peopleware-5",
+        "coverUrl": "https://cdn.kobo.com/book-images/55c42d8c-860a-4500-8f91-ec79d695d08d/1200/1200/False/peopleware-5.jpg",
+        "originalPrice": 340,
+        "koboRating": 5,
+        "koboRatingCount": 1,
+        "isbn": "3119869916240",
+        "readmoo": null,
+        "books": null,
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/267927422",
+          "enAuthor": "Tom DeMarco"
+        },
+        "amazon": {
+          "rating": 4.4,
+          "ratingCount": 1197,
+          "url": "https://www.amazon.com/dp/B0CLKZ78V1"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/04",
+        "title": "白话零信任",
+        "originalTitle": null,
+        "author": "冀托",
+        "description": "零信任是近年來安全領域的熱門話題，已經在多個行業進入落地階段。本書總結了零信任應對各類安全威脅的防禦手段，介紹了如何根據實際情況規劃、建設零信任網路，如何使用零信任進行整體安全運營。",
+        "url": "https://www.kobo.com/tw/zh/ebook/1hXxd1TORzOaw8_8IbmPjQ",
+        "coverUrl": "https://cdn.kobo.com/book-images/d6df1d37-d165-480f-b51f-4780cc44a118/1200/1200/False/1hXxd1TORzOaw8_8IbmPjQ.jpg",
+        "originalPrice": 310,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "7584047379524",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/05",
+        "title": "漫長的告別【偵探馬羅系列最高傑作】—獨家收錄村上春樹日版譯後記",
+        "originalTitle": "The Long Goodbye",
+        "author": "瑞蒙．錢德勒",
+        "description": "故事從加州的一處酒店開場，私家偵探馬羅遇到了一個穿著得體、蒼白有禮但臉上有疤的男子，接下來他們將開始一段短暫卻要命的友誼，這段已經被視為偵探小說史上經典的動人友情將會為馬羅帶來難以探測的危機。",
+        "url": "https://www.kobo.com/tw/zh/ebook/XLhDu0VEsTelw23pLGEnhw",
+        "coverUrl": "https://cdn.kobo.com/book-images/5257bbff-e4b3-4b1c-a348-4bb9232023dc/1200/1200/False/XLhDu0VEsTelw23pLGEnhw.jpg",
+        "originalPrice": 266,
+        "koboRating": 0,
+        "koboRatingCount": 5,
+        "isbn": "3029571348704",
+        "readmoo": null,
+        "books": null,
+        "goodreads": {
+          "rating": 4.19,
+          "ratingCount": 49077,
+          "url": "https://www.goodreads.com/book/show/2054",
+          "enAuthor": "Raymond Chandler"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0DK6S5D68"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/06",
+        "title": "23對染色體",
+        "originalTitle": "Genome: the Autobiography of a species in 23 Chapters",
+        "author": "馬特．瑞德利",
+        "description": "第一本詳實介紹人類基因組，既叫好又叫座的遺傳學科普書。作者從人類的23對染色體裡各選出一個新發現的基因，述說其故事，並將人類與其遠祖的歷史，由生命誕生之初娓娓道來，鋪陳到未來醫學的啟蒙之際。",
+        "url": "https://www.kobo.com/tw/zh/ebook/_DmxvBuMnjC6LrhmA0i94Q",
+        "coverUrl": "https://cdn.kobo.com/book-images/ba5e0f2a-8cc8-45fc-a2f3-be69b3851600/1200/1200/False/_DmxvBuMnjC6LrhmA0i94Q.jpg",
+        "originalPrice": 360,
+        "koboRating": 4.5,
+        "koboRatingCount": 4,
+        "isbn": "9786263180741",
+        "readmoo": {
+          "rating": 4.4,
+          "ratingCount": 8,
+          "url": "https://readmoo.com/book/210209784000101"
+        },
+        "books": {
+          "rating": 4,
+          "ratingCount": 1,
+          "url": "https://www.books.com.tw/products/E050116752"
+        },
+        "goodreads": {
+          "rating": 4.06,
+          "ratingCount": 28791,
+          "url": "https://www.goodreads.com/book/show/4591",
+          "enAuthor": "Matt Ridley"
+        },
+        "amazon": {
+          "rating": 4.4,
+          "ratingCount": 1948,
+          "url": "https://www.amazon.com/dp/B00AXXUA7C"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/07",
+        "title": "如果國家是100人島～東大生讓『經濟學』變好玩的秒懂筆記",
+        "originalTitle": "東大生が日本を100人の島に例えたら 面白いほど経済がわかった!",
+        "author": "Mugitaro",
+        "description": "東大生獨創「100人島」趣味故事，複雜的經濟學理論一讀就懂。書中的島嶼故事皆改編自現實世界的經濟時事，作者會在每章末詳細解說來龍去脈，帶領讀者了解全球經濟大事，吸收到最全面且系統化的經濟學知識。",
+        "url": "https://www.kobo.com/tw/zh/ebook/va_Ewpr1jTGaUVPO998a7g",
+        "coverUrl": "https://cdn.kobo.com/book-images/36f587c1-733f-40ac-a5fe-adf1c92e23da/1200/1200/False/va_Ewpr1jTGaUVPO998a7g.jpg",
+        "originalPrice": 385,
+        "koboRating": 4.2,
+        "koboRatingCount": 5,
+        "isbn": "9789863849711",
+        "readmoo": {
+          "rating": 4.9,
+          "ratingCount": 14,
+          "url": "https://readmoo.com/book/210306294000101"
+        },
+        "books": {
+          "rating": 5,
+          "ratingCount": 7,
+          "url": "https://www.books.com.tw/products/E050195173"
+        },
+        "goodreads": {
+          "rating": 4,
+          "ratingCount": 2,
+          "url": "https://www.goodreads.com/book/show/204581611-100",
+          "enAuthor": "Mugitaro"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/08",
+        "title": "危險心智：司法精神醫學專家的暴力犯罪檔案",
+        "originalTitle": "Dangerous Minds: A Forensic Psychiatrist's Quest to Understand Violence",
+        "author": "塔吉．納森醫師",
+        "description": "從事司法精神醫學工作超過二十年，塔吉．納森醫師透過經手的奇特案件，探討暴力行為背後的心理歷程。以令人信服的醫學角度分析這些病患，是如何受到童年創傷或社會與文化影響，才選擇往危險行為靠攏。",
+        "url": "https://www.kobo.com/tw/zh/ebook/g-1l2TVd2Dm9qrw78jTuMg",
+        "coverUrl": "https://cdn.kobo.com/book-images/c77e2e72-d71e-4874-9a08-a407df59489d/1200/1200/False/g-1l2TVd2Dm9qrw78jTuMg.jpg",
+        "originalPrice": 364,
+        "koboRating": 5,
+        "koboRatingCount": 1,
+        "isbn": "9789864931712",
+        "readmoo": {
+          "rating": 4.7,
+          "ratingCount": 6,
+          "url": "https://readmoo.com/book/210324263000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050212845"
+        },
+        "goodreads": {
+          "rating": 4.06,
+          "ratingCount": 214,
+          "url": "https://www.goodreads.com/book/show/58557307",
+          "enAuthor": "Taj Nathan"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0B4JGMPTJ"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/09",
+        "title": "動動天才：伸展、重訓前提升運動感的高效法",
+        "originalTitle": "「動き」の天才になる!：筋トレ・ストレッチ以前の運動センスを高める方法",
+        "author": "JIDAI",
+        "description": "成為運用身體的天才。隨著本書六大章節的介紹，一起練習如何提高對身體的熟悉度，在維持身心的協調、能量順暢流動後，不僅能提升運動效果，也會在不知不覺間，感受到身體更加靈敏輕盈的改變。",
+        "url": "https://www.kobo.com/tw/zh/ebook/SVu_2iIjjz6yhHVTAu7iaw",
+        "coverUrl": "https://cdn.kobo.com/book-images/c5358429-3aed-4f2a-afdf-1b7f243cd96d/1200/1200/False/SVu_2iIjjz6yhHVTAu7iaw.jpg",
+        "originalPrice": 294,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "9789863708247",
+        "readmoo": {
+          "rating": 3,
+          "ratingCount": 1,
+          "url": "https://readmoo.com/book/210403755000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050276341"
+        },
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/72965653",
+          "enAuthor": "JIDAI"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      }
+    ]
+  },
+  {
     "week": 48,
     "books": [
       {
