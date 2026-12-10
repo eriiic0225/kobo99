@@ -1,5 +1,265 @@
 [
   {
+    "week": 50,
+    "books": [
+      {
+        "date": "12/10",
+        "title": "吝嗇鬼與揮霍者：行為科學家真相全揭密！從人際衝突、情緒勒索、價值矛盾、擇偶交友到宿命世襲的金錢心理學",
+        "originalTitle": "Tightwads and Spendthrifts：Navigating the Money Minefield in Real Relationships",
+        "author": "史考特·瑞克（Scott Rick）",
+        "description": "談錢傷感情，不談錢萬萬不行。改變金錢觀思維，生活百事順暢無礙，透過本書認識你的金錢心理，教導找出的適合自己和諧金錢心態。在金錢和健全關係中取得最佳平衡！讓你的生活與理財之路不再崎嶇。",
+        "url": "https://www.kobo.com/tw/zh/ebook/FwdH7kLwyzGhtchdBczoyg",
+        "coverUrl": "https://cdn.kobo.com/book-images/aefaf3d5-6d0f-4a65-9f19-a8ac717d9def/1200/1200/False/FwdH7kLwyzGhtchdBczoyg.jpg",
+        "originalPrice": 266,
+        "koboRating": 2,
+        "koboRatingCount": 1,
+        "isbn": "9786267643273",
+        "readmoo": {
+          "rating": 4.7,
+          "ratingCount": 3,
+          "url": "https://readmoo.com/book/210383027000101"
+        },
+        "books": {
+          "rating": 3,
+          "ratingCount": 2,
+          "url": "https://www.books.com.tw/products/E050261596"
+        },
+        "goodreads": null,
+        "amazon": {
+          "rating": 4.6,
+          "ratingCount": 34,
+          "url": "https://www.amazon.com/dp/B0C1X6XZJP"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "not_found",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/11",
+        "title": "超越AI的思考架構",
+        "originalTitle": "Framers:Human Advantage in an Age of Technology and Turmoil",
+        "author": "庫基耶",
+        "description": "以思維造局迎戰數位變局，AI善於計算，但想解決問題，依然得靠人類獨有的思考架構。在這個全球動盪的時代，我們應該擴增自己的架構庫，以便因應各種問題，將事情看得更深、更透澈，找出理想的新思考架構。",
+        "url": "https://www.kobo.com/tw/zh/ebook/ai-139",
+        "coverUrl": "https://cdn.kobo.com/book-images/434c696c-27ad-4318-b71d-752ca12a9e46/1200/1200/False/ai-139.jpg",
+        "originalPrice": 360,
+        "koboRating": 3.5,
+        "koboRatingCount": 5,
+        "isbn": "9786263553484",
+        "readmoo": {
+          "rating": 2.5,
+          "ratingCount": 2,
+          "url": "https://readmoo.com/book/210288616000101"
+        },
+        "books": {
+          "rating": 5,
+          "ratingCount": 1,
+          "url": "https://www.books.com.tw/products/E050178007"
+        },
+        "goodreads": null,
+        "amazon": {
+          "rating": 4.3,
+          "ratingCount": 186,
+          "url": "https://www.amazon.com/dp/B08JKPL48K"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "not_found",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/11",
+        "title": "开蒙：京剧常识与鉴赏一本通",
+        "originalTitle": null,
+        "author": "张永和 张婧",
+        "description": "本書是一部瞭解京劇基本常識與鑒賞方法的圖文百科式入門讀物。意在引導廣大青少年瞭解京劇，走近國粹。幫助他們通過對京劇基本常識與外在形式包括唱念做打、手眼身法步等的把握，感悟京劇藝術的魅力。",
+        "url": "https://www.kobo.com/tw/zh/ebook/pqXyn9enNz2Rc1ZEionA5Q",
+        "coverUrl": "https://cdn.kobo.com/book-images/823497a8-da7e-4d12-ab01-475298e49c76/1200/1200/False/pqXyn9enNz2Rc1ZEionA5Q.jpg",
+        "originalPrice": 311,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "7584049665830",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/12",
+        "title": "米奇7號【寄生上流金獎導演開拍！羅伯派汀森分飾8角】",
+        "originalTitle": "Mickey 7",
+        "author": "愛德華．艾希頓Edward Ashton",
+        "description": "死亡不好玩，但偏偏要死了才有活路，那該怎麼辦？在太空任務中，靠著高科技複製技術，米奇總是能起死回生。兩位米奇要先攜手躲過所有基地人員的考驗，可拋可棄的宇宙級社畜求生指南，死活都要看。",
+        "url": "https://www.kobo.com/tw/zh/ebook/rsQ8w0X0BDKbffD12re_ow",
+        "coverUrl": "https://cdn.kobo.com/book-images/dbfc34b5-9f84-41bc-a147-7d68f5b8cc3c/1200/1200/False/rsQ8w0X0BDKbffD12re_ow.jpg",
+        "originalPrice": 294,
+        "koboRating": 3.68,
+        "koboRatingCount": 25,
+        "isbn": "9786269673315",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "error",
+          "books": "error",
+          "goodreads": "not_found",
+          "amazon": "not_found"
+        }
+      },
+      {
+        "date": "12/13",
+        "title": "萬物簡史（上）：天地奇航",
+        "originalTitle": "A Short History of Nearly Everything",
+        "author": "比爾．布萊森",
+        "description": "最受歡迎的旅遊科普作家，為天地萬物寫下最動人的傳記。人類認識自然的過程，歷經了各種曲折，即便經過極大的努力，至今仍有許多未解之謎。布萊森以幽默、驚奇的方式，帶領讀者從一無所知，到近乎無所不知。",
+        "url": "https://www.kobo.com/tw/zh/ebook/gT8dm33pLD-ghq16H05hQQ",
+        "coverUrl": "https://cdn.kobo.com/book-images/e260bb31-fc09-4914-8859-e0d7cbfff5f4/1200/1200/False/gT8dm33pLD-ghq16H05hQQ.jpg",
+        "originalPrice": 563,
+        "koboRating": 3.67,
+        "koboRatingCount": 3,
+        "isbn": "9789865252465",
+        "readmoo": {
+          "rating": 4.7,
+          "ratingCount": 46,
+          "url": "https://readmoo.com/book/210189408000101"
+        },
+        "books": null,
+        "goodreads": {
+          "rating": 4.21,
+          "ratingCount": 439926,
+          "url": "https://www.goodreads.com/book/show/21",
+          "enAuthor": "Bill  Bryson"
+        },
+        "amazon": {
+          "rating": 4.6,
+          "ratingCount": 19978,
+          "url": "https://www.amazon.com/dp/B000FBFNII"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "not_found",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/14",
+        "title": "厭女：日本的女性嫌惡（全新增訂版）",
+        "originalTitle": null,
+        "author": "上野千鶴子",
+        "description": "女性主義經典力作。為何女子被弄得很難搞？你可能從來不知道，自己患了厭女症。日本女性主義學者上野千鶴子剖析日本社會「性」與「性別」相關議題，所有的理所當然與難以啟齒的不快，都是厭女症作祟。",
+        "url": "https://www.kobo.com/tw/zh/ebook/9AN7QfUl2zOoOpFaof2xUQ",
+        "coverUrl": "https://cdn.kobo.com/book-images/86190b6b-508d-4576-98e1-74e15dcfe4a1/1200/1200/False/9AN7QfUl2zOoOpFaof2xUQ.jpg",
+        "originalPrice": 273,
+        "koboRating": 4.54,
+        "koboRatingCount": 48,
+        "isbn": "9789863235620",
+        "readmoo": null,
+        "books": null,
+        "goodreads": {
+          "rating": 4.39,
+          "ratingCount": 958,
+          "url": "https://www.goodreads.com/book/show/198771074",
+          "enAuthor": "Chizuko Ueno"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "error",
+          "books": "error",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/15",
+        "title": "這樣管理Z世代：不討好也不打擊的11條「平衡感」法則，帶出穩定新世代人才！",
+        "originalTitle": "若者に辞められると困るので、強く言えません：マネジャーの心の負担を減らす11のルール",
+        "author": "橫山信弘",
+        "description": "管理Z世代屬下，不必討好也不刻意嚴厲，只要掌握「平衡感」。本書中整理出11條管理溝通術，協助管理者在這個變化不斷的新世代有效管理員工、進行溝通，在不同工作情境與突發狀況下也能輕鬆應對。",
+        "url": "https://www.kobo.com/tw/zh/ebook/z-11-1",
+        "coverUrl": "https://cdn.kobo.com/book-images/97667aeb-4302-4439-99a9-115ae1df6f3c/1200/1200/False/z-11-1.jpg",
+        "originalPrice": 280,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "9786267691311",
+        "readmoo": {
+          "rating": 4,
+          "ratingCount": 1,
+          "url": "https://readmoo.com/book/210391823000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050268247"
+        },
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/204541998",
+          "enAuthor": null
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/16",
+        "title": "有趣到睡不著的演化：沒有你我也無法生存？",
+        "originalTitle": null,
+        "author": "長谷川英祐",
+        "description": "千萬別把它當作睡前讀物，因為你一翻開就停不下來！書本舉出多種生物為例，用科學觀點說明生物「為何」、「如何」發展出這些奇特生態，並闡述演化論的歷史以及未來的發展。一起踏上演化論的探險之旅吧。",
+        "url": "https://www.kobo.com/tw/zh/ebook/_3yNL1BFdDOauTYaFKJXww",
+        "coverUrl": "https://cdn.kobo.com/book-images/8aaffe8f-39ea-49a7-8156-def62ed94523/1200/1200/False/_3yNL1BFdDOauTYaFKJXww.jpg",
+        "originalPrice": 266,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "9786269845293",
+        "readmoo": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://readmoo.com/book/210381244000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050259140"
+        },
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      }
+    ]
+  },
+  {
     "week": 49,
     "books": [
       {
