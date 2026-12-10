@@ -110,15 +110,24 @@
         "koboRating": 3.68,
         "koboRatingCount": 25,
         "isbn": "9786269673315",
-        "readmoo": null,
+        "readmoo": {
+          "rating": 4.3,
+          "ratingCount": 280,
+          "url": "https://readmoo.com/book/210258642000101"
+        },
         "books": null,
-        "goodreads": null,
+        "goodreads": {
+          "rating": 3.78,
+          "ratingCount": 66452,
+          "url": "https://www.goodreads.com/book/show/62030429",
+          "enAuthor": "Edward Ashton"
+        },
         "amazon": null,
         "scrapeStatus": {
           "kobo": "ok",
-          "readmoo": "error",
+          "readmoo": "ok",
           "books": "error",
-          "goodreads": "not_found",
+          "goodreads": "ok",
           "amazon": "not_found"
         }
       },
@@ -171,7 +180,11 @@
         "koboRating": 4.54,
         "koboRatingCount": 48,
         "isbn": "9789863235620",
-        "readmoo": null,
+        "readmoo": {
+          "rating": 4.5,
+          "ratingCount": 95,
+          "url": "https://readmoo.com/book/210290762000101"
+        },
         "books": null,
         "goodreads": {
           "rating": 4.39,
@@ -182,7 +195,7 @@
         "amazon": null,
         "scrapeStatus": {
           "kobo": "ok",
-          "readmoo": "error",
+          "readmoo": "ok",
           "books": "error",
           "goodreads": "ok",
           "amazon": "skipped"
@@ -247,13 +260,18 @@
           "ratingCount": 0,
           "url": "https://www.books.com.tw/products/E050259140"
         },
-        "goodreads": null,
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/231208246",
+          "enAuthor": null
+        },
         "amazon": null,
         "scrapeStatus": {
           "kobo": "ok",
           "readmoo": "ok",
           "books": "ok",
-          "goodreads": "not_found",
+          "goodreads": "ok",
           "amazon": "skipped"
         }
       }
