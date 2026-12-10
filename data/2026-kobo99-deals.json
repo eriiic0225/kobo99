@@ -185,7 +185,11 @@
           "ratingCount": 95,
           "url": "https://readmoo.com/book/210290762000101"
         },
-        "books": null,
+        "books": {
+          "rating": 5,
+          "ratingCount": 5,
+          "url": "https://www.books.com.tw/products/E050180011"
+        },
         "goodreads": {
           "rating": 4.39,
           "ratingCount": 958,
@@ -196,7 +200,7 @@
         "scrapeStatus": {
           "kobo": "ok",
           "readmoo": "ok",
-          "books": "error",
+          "books": "ok",
           "goodreads": "ok",
           "amazon": "skipped"
         }
