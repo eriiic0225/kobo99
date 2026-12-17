@@ -1,5 +1,288 @@
 [
   {
+    "week": 51,
+    "books": [
+      {
+        "date": "12/17",
+        "title": "好問：化異見為助力的關鍵說服力",
+        "originalTitle": null,
+        "author": "特雷．高迪",
+        "description": "爭吵，解決不了對立，有效提問，才能讓人不知不覺被你打動，前美國聯邦檢察官暨眾議院議員──特雷‧高迪，匯集20年法律工作與政黨協商的案例經驗，教你如何有效溝通，幫助你在爭論中證明或駁斥觀點。",
+        "url": "https://www.kobo.com/tw/zh/ebook/TBM13eFNmjGvyT7Dcmnorg",
+        "coverUrl": "https://cdn.kobo.com/book-images/62514903-f062-451b-b5ba-e8e33f3e69f1/1200/1200/False/TBM13eFNmjGvyT7Dcmnorg.jpg",
+        "originalPrice": 315,
+        "koboRating": 4.37,
+        "koboRatingCount": 19,
+        "isbn": "9789860651348",
+        "readmoo": {
+          "rating": 4.3,
+          "ratingCount": 11,
+          "url": "https://readmoo.com/book/210179766000101"
+        },
+        "books": null,
+        "goodreads": {
+          "rating": 4.17,
+          "ratingCount": 1722,
+          "url": "https://www.goodreads.com/book/show/75339174",
+          "enAuthor": "Trey Gowdy"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "not_found",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/18",
+        "title": "全人療癒：你就是自己最棒的治療師，400萬人見證的每日自我修復療程（附未來自我日誌實作導引）",
+        "originalTitle": "How to Do The Work: Recognize Your Patterns, Heal From Your Past, and Create Your Self",
+        "author": "妮可・勒佩拉（Nicole LePera）",
+        "description": "一位心理學家的身心靈覺醒，成為400萬人見證的國際自癒運動，一年內全球近百萬人響應。如果你正走在自我成長的路上，這本書你非讀不可，沒有人比你更懂你，更能療癒你自己。因為，你就是自己最棒的治療師。",
+        "url": "https://www.kobo.com/tw/zh/ebook/Icvs8i8l9j-IUafTc4Eo4w",
+        "coverUrl": "https://cdn.kobo.com/book-images/d7ba33a6-3144-40ef-bd52-591a9ab48abc/1200/1200/False/Icvs8i8l9j-IUafTc4Eo4w.jpg",
+        "originalPrice": 273,
+        "koboRating": 5,
+        "koboRatingCount": 3,
+        "isbn": "9789861756202",
+        "readmoo": {
+          "rating": 5,
+          "ratingCount": 16,
+          "url": "https://readmoo.com/book/210189485000101"
+        },
+        "books": {
+          "rating": 4,
+          "ratingCount": 1,
+          "url": "https://www.books.com.tw/products/E050099128"
+        },
+        "goodreads": {
+          "rating": 4.5,
+          "ratingCount": 2,
+          "url": "https://www.goodreads.com/book/show/57587492",
+          "enAuthor": "James Martin"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "not_found"
+        }
+      },
+      {
+        "date": "12/18",
+        "title": "扪虱记",
+        "originalTitle": null,
+        "author": "李仰勇",
+        "description": "本書是一部歷史小說。故事背景取自群雄紛起的五胡十六國時期。主人公王猛助苻堅誅殺暴君苻生，政變登基，率六萬精兵擊敗前燕四十萬大軍，成就了功逾孔明的千古偉業，本書適合大眾讀者，特別是歷史愛好者閱讀。",
+        "url": "https://www.kobo.com/tw/zh/ebook/FPz5_URa-zO6KZubBgjodw",
+        "coverUrl": "https://cdn.kobo.com/book-images/bd28131f-40d2-401b-9c8c-8cd460ef8a22/1200/1200/False/FPz5_URa-zO6KZubBgjodw.jpg",
+        "originalPrice": 390,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "7584046678744",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/19",
+        "title": "佩吉男孩：他的破框與跨越（好萊塢知名影星艾略特．佩吉唯一親筆自傳）",
+        "originalTitle": "Pageboy",
+        "author": "艾略特．佩吉（Elliot Page）",
+        "description": "獲選《時代》雜誌百大最有影響力人物艾略特．佩吉唯一親筆自傳。這不僅僅是突破框架和跨越性別的故事，更是世上任何人找到真實的自己，必經的成長旅程。寫給所有正走在自我探尋這條路上的人。",
+        "url": "https://www.kobo.com/tw/zh/ebook/oa98PHDCcTepkhKrxoepVw",
+        "coverUrl": "https://cdn.kobo.com/book-images/29bd9f12-f656-4282-acee-d36851ce0537/1200/1200/False/oa98PHDCcTepkhKrxoepVw.jpg",
+        "originalPrice": 336,
+        "koboRating": 5,
+        "koboRatingCount": 1,
+        "isbn": "9786263494534",
+        "readmoo": {
+          "rating": 4.2,
+          "ratingCount": 9,
+          "url": "https://readmoo.com/book/210297355000101"
+        },
+        "books": {
+          "rating": 4.5,
+          "ratingCount": 2,
+          "url": "https://www.books.com.tw/products/E050185155"
+        },
+        "goodreads": {
+          "rating": 3.72,
+          "ratingCount": 80116,
+          "url": "https://www.goodreads.com/book/show/60473073",
+          "enAuthor": "Elliot Page"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0B54L5MQW"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/20",
+        "title": "回到地球",
+        "originalTitle": null,
+        "author": "妮可．斯托特（Nicole Stott）",
+        "description": "我們都在一艘巨大的太空船上，她的名字就叫做「地球」。跳脫地面人的視角，從更高的層次來審視我們唯一的家園，以及我們對她的使命。八則動人的地球故事，你不必上太空，也能找到自己的地球升起時刻。",
+        "url": "https://www.kobo.com/tw/zh/ebook/81pIxPKawTSIHpfjE3re7Q",
+        "coverUrl": "https://cdn.kobo.com/book-images/de981186-3622-4eff-ad80-6fe96c451b07/1200/1200/False/81pIxPKawTSIHpfjE3re7Q.jpg",
+        "originalPrice": 364,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "7362269577842",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "12/21",
+        "title": "羅素的幸福哲學：從憂鬱厭世到用熱情擁抱世界",
+        "originalTitle": "The Conquest of Happiness",
+        "author": "伯特蘭．羅素",
+        "description": "羅素以現代邏輯學的奠基者聞名於世。本書融合了哲學、心理學和社會學的分析，諸多文句也充滿了洞見和積極意義，無怪乎當代的哲學大師丹尼爾．丹尼特稱讚本書為「自我成長類書籍的原型」。",
+        "url": "https://www.kobo.com/tw/zh/ebook/SkekTo3M_ji_L-CAG0-D5g",
+        "coverUrl": "https://cdn.kobo.com/book-images/a7c071fe-a4f4-45c0-800a-2f190435a6a4/1200/1200/False/SkekTo3M_ji_L-CAG0-D5g.jpg",
+        "originalPrice": 245,
+        "koboRating": 3,
+        "koboRatingCount": 3,
+        "isbn": "9786264193955",
+        "readmoo": {
+          "rating": 4.5,
+          "ratingCount": 2,
+          "url": "https://readmoo.com/book/210391753000101"
+        },
+        "books": {
+          "rating": 4,
+          "ratingCount": 1,
+          "url": "https://www.books.com.tw/products/E050265853"
+        },
+        "goodreads": {
+          "rating": 4.02,
+          "ratingCount": 17060,
+          "url": "https://www.goodreads.com/book/show/51783",
+          "enAuthor": "Bertrand Russell"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0HD75HP7C"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/22",
+        "title": "逆轉自體免疫疾病(二版)：整合六大照護關鍵，幫你戰勝過敏、濕疹、乾癬、甲狀腺、類風濕性關節炎……等慢性發炎疾病",
+        "originalTitle": "Beat Autoimmune: The 6 Keys to Reverse Your Condition and Reclaim Your Health",
+        "author": "潘茉．吉波拉(Palmer Kippola)",
+        "description": "再會，永別了！自體免疫疑難雜症！自體免疫疾病是可以治癒的，本書將運用自體免疫等式，帶你告別惱人病症。本書探討了導致自身免疫疾病的六個根本原因，而它們也正是幫助你恢復健康的關鍵因素。",
+        "url": "https://www.kobo.com/tw/zh/ebook/YIQeixe73z-y07I90iqkGg",
+        "coverUrl": "https://cdn.kobo.com/book-images/52613cd0-6935-4a2c-8bc3-aaf87713dea4/1200/1200/False/YIQeixe73z-y07I90iqkGg.jpg",
+        "originalPrice": 385,
+        "koboRating": 3.5,
+        "koboRatingCount": 22,
+        "isbn": "9786267313220",
+        "readmoo": {
+          "rating": 4.3,
+          "ratingCount": 3,
+          "url": "https://readmoo.com/book/210277994000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050166257"
+        },
+        "goodreads": {
+          "rating": 4.29,
+          "ratingCount": 14,
+          "url": "https://www.goodreads.com/book/show/55614704",
+          "enAuthor": "Palmer Kippola"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B07F5Y8XBP"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "12/23",
+        "title": "六極物理：極快、極大、極重、極小、極熱、極冷，探索極限世界",
+        "originalTitle": null,
+        "author": "嚴伯鈞",
+        "description": "穿越六個極限世界，讓科學延伸你的感知力。本書絕非你對科學好奇心和求知欲的終點，而是讓你把從中學到的物理學思維做為求知的起點，從此奔向更加廣闊的、神祕的海洋，送給每位讀者的物理啟蒙書。",
+        "url": "https://www.kobo.com/tw/zh/ebook/gto2WqeWkjCwynKa_6mXow",
+        "coverUrl": "https://cdn.kobo.com/book-images/d4d2eb42-d328-4a6d-bde7-251acf6b8e6b/1200/1200/False/gto2WqeWkjCwynKa_6mXow.jpg",
+        "originalPrice": 350,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "9789571394800",
+        "readmoo": {
+          "rating": 5,
+          "ratingCount": 1,
+          "url": "https://readmoo.com/book/210204048000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050110643"
+        },
+        "goodreads": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.goodreads.com/book/show/88869516",
+          "enAuthor": null
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      }
+    ]
+  },
+  {
     "week": 50,
     "books": [
       {
