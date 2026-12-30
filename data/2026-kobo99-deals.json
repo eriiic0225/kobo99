@@ -1,5 +1,304 @@
 [
   {
+    "week": 53,
+    "books": [
+      {
+        "date": "12/31",
+        "title": "輿情操縱：用數據操控心智的鼻祖「析模公司」運作大揭密",
+        "originalTitle": null,
+        "author": "吉兒‧萊波爾（Jill Lepore）",
+        "description": "這家企業自詡是約翰・甘迺迪贏得總統大選的幕後操盤手。早在冷戰時期，它便開啟先河研發電腦程式模擬人類思考，用來預測乃至操控人們的行為與思考。想了解當今「數位操控戰」，你不能不知道它的歷史！",
+        "url": "https://www.kobo.com/tw/zh/ebook/joEk1Bp3UDCaMHrpc5izDg",
+        "coverUrl": "https://cdn.kobo.com/book-images/0bbbfacb-73f4-416d-9c7d-0d05c6cf2d38/1200/1200/False/joEk1Bp3UDCaMHrpc5izDg.jpg",
+        "originalPrice": 406,
+        "koboRating": 4,
+        "koboRatingCount": 2,
+        "isbn": "9786269584499",
+        "readmoo": {
+          "rating": 4,
+          "ratingCount": 1,
+          "url": "https://readmoo.com/book/210231165000101"
+        },
+        "books": {
+          "rating": 2.5,
+          "ratingCount": 4,
+          "url": "https://www.books.com.tw/products/E050132972"
+        },
+        "goodreads": {
+          "rating": 2,
+          "ratingCount": 1,
+          "url": "https://www.goodreads.com/book/show/121831008",
+          "enAuthor": null
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "01/01",
+        "title": "更快樂的選擇：哈佛史上最受歡迎的正向心理學，5個面向鍛造反脆弱韌性，建立心理復原力！",
+        "originalTitle": "Happier, No Matter What: Cultivating Hope, Resilience, and Purpose in Hard Times",
+        "author": "塔爾．班夏哈(Tal Ben-Shahar)",
+        "description": "快樂，不是來自完美無傷，而是取決於行動選擇。哈佛人讚譽改變人生的一堂課，哈佛史上最受歡迎正向心理學的教授班夏哈，再次指引我們更快樂的途徑，從5個面向鍛鍊心力量，每一天都比過去更完整、更有力量。",
+        "url": "https://www.kobo.com/tw/zh/ebook/_SxCWR5EczObmB7I3wbRUw",
+        "coverUrl": "https://cdn.kobo.com/book-images/681e2fb0-0aa9-4456-8d48-7fea53c83176/1200/1200/False/_SxCWR5EczObmB7I3wbRUw.jpg",
+        "originalPrice": 280,
+        "koboRating": 5,
+        "koboRatingCount": 8,
+        "isbn": "9789863988526",
+        "readmoo": {
+          "rating": 4.4,
+          "ratingCount": 43,
+          "url": "https://readmoo.com/book/210258991000101"
+        },
+        "books": {
+          "rating": 5,
+          "ratingCount": 3,
+          "url": "https://www.books.com.tw/products/E050149997"
+        },
+        "goodreads": {
+          "rating": 4.14,
+          "ratingCount": 609,
+          "url": "https://www.goodreads.com/book/show/177049850",
+          "enAuthor": "Tal Ben-Shahar"
+        },
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "not_found"
+        }
+      },
+      {
+        "date": "01/01",
+        "title": "考古中国：15位考古学家说上下五千年",
+        "originalTitle": null,
+        "author": "许宏 等",
+        "description": "一本以考古視角呈現5000年中華文明的通識讀本。精選15個代表中華文明的大遺址，考古學家們精彩講述親歷的考古故事、生動闡釋考古發現背後中華文明的大建設、大交流、大夢想，致敬中國考古百年。",
+        "url": "https://www.kobo.com/tw/zh/ebook/BOlcK60tOjyua76U6hDtaA",
+        "coverUrl": "https://cdn.kobo.com/book-images/a2156a30-4641-4df8-a121-a9c513ad7b0e/1200/1200/False/BOlcK60tOjyua76U6hDtaA.jpg",
+        "originalPrice": 585,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "7553521736168",
+        "readmoo": null,
+        "books": null,
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "not_found",
+          "books": "skipped",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "02/01",
+        "title": "擦除",
+        "originalTitle": "奧斯卡得獎電影《美式小說》原著Erasure",
+        "author": "帕西瓦‧艾佛列特",
+        "description": "二十一世紀紐約時報百大好書。這個世界要求你自我介紹兩次，第一次是你真正的樣子，第二次是別人告訴你該有的樣子。作家書不賣，家庭破碎，經紀人抱怨他寫的東西「不夠黑」，如何是好？",
+        "url": "https://www.kobo.com/tw/zh/ebook/RrgmSneNvTOYK0N2CEfo6Q",
+        "coverUrl": "https://cdn.kobo.com/book-images/872269bf-de6d-4c95-b2e8-59664907f703/1200/1200/False/RrgmSneNvTOYK0N2CEfo6Q.jpg",
+        "originalPrice": 298,
+        "koboRating": 5,
+        "koboRatingCount": 1,
+        "isbn": "9786264330510",
+        "readmoo": {
+          "rating": 4.2,
+          "ratingCount": 26,
+          "url": "https://readmoo.com/book/210400962000101"
+        },
+        "books": {
+          "rating": 4.5,
+          "ratingCount": 2,
+          "url": "https://www.books.com.tw/products/E050275994"
+        },
+        "goodreads": {
+          "rating": 4.16,
+          "ratingCount": 37183,
+          "url": "https://www.goodreads.com/book/show/239566354",
+          "enAuthor": "Percival Everett"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/1555975992"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "03/01",
+        "title": "表觀遺傳大革命：現代生物學如何改寫我們認知的基因、遺傳與疾病",
+        "originalTitle": "The Epigenetics Revolution: How modern biology is rewriting our understanding of genetics: disease and inheritance",
+        "author": "奈莎‧卡雷",
+        "description": "基因只是一個腳本，後天的一切影響更大。本書中透過開花植物、三花貓、小鼠實驗、蜜蜂雌雄遺傳、果蠅突變等等研究探討基因與外界之間的互動關係，也探索了這一門學科對人類的深遠影響。",
+        "url": "https://www.kobo.com/tw/zh/ebook/AV0g_R0_ujGsVVb2uzO2EQ",
+        "coverUrl": "https://cdn.kobo.com/book-images/2b5e4e5b-eab4-4870-8423-03222f651142/1200/1200/False/AV0g_R0_ujGsVVb2uzO2EQ.jpg",
+        "originalPrice": 420,
+        "koboRating": 5,
+        "koboRatingCount": 1,
+        "isbn": "9789862625095",
+        "readmoo": {
+          "rating": 4.6,
+          "ratingCount": 9,
+          "url": "https://readmoo.com/book/210200216000101"
+        },
+        "books": {
+          "rating": null,
+          "ratingCount": 0,
+          "url": "https://www.books.com.tw/products/E050108486"
+        },
+        "goodreads": {
+          "rating": 5,
+          "ratingCount": 1,
+          "url": "https://www.goodreads.com/book/show/85778715",
+          "enAuthor": "Nessa Carey"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0074MTTEK"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "04/01",
+        "title": "CHANGING！轉型地圖：在變動時代創造新選擇",
+        "originalTitle": null,
+        "author": "Sandy Su（蘇盈如）",
+        "description": "轉型就是世界趨勢。全球市場已經進行一輪洗牌，工作和人生也跟著洗牌。但你不知道的是，機會其實變得更多了，這是一本改變你既有思維的書，世界在變，你不能不變。本書指引你最具體的轉型樣貌！",
+        "url": "https://www.kobo.com/tw/zh/ebook/changing-3",
+        "coverUrl": "https://cdn.kobo.com/book-images/038370b9-8a09-494a-9cd4-240fb9e1aee0/1200/1200/False/changing-3.jpg",
+        "originalPrice": 316,
+        "koboRating": 4.5,
+        "koboRatingCount": 2,
+        "isbn": "9786263615755",
+        "readmoo": {
+          "rating": 4,
+          "ratingCount": 9,
+          "url": "https://readmoo.com/book/210327140000101"
+        },
+        "books": {
+          "rating": 4.5,
+          "ratingCount": 8,
+          "url": "https://www.books.com.tw/products/E050215147"
+        },
+        "goodreads": null,
+        "amazon": null,
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "not_found",
+          "amazon": "skipped"
+        }
+      },
+      {
+        "date": "05/01",
+        "title": "蠻骨猶存",
+        "originalTitle": "Salvage the Bones",
+        "author": "潔思敏．沃德",
+        "description": "美國國家圖書獎得獎小說。全書架構在風災前後十二天的過程，直到重創後的驚人啟示。這是一部慈悲的小說，刻劃著家人甚至鄰人們，如何憑著愛去克服生活中的各種苦難，卻也真實地揭露底層家庭生活的無助。",
+        "url": "https://www.kobo.com/tw/zh/ebook/JxD7A_FnHj-HFwgIj8fNPQ",
+        "coverUrl": "https://cdn.kobo.com/book-images/299677d6-2b53-455b-abf2-29a92808c9ba/1200/1200/False/JxD7A_FnHj-HFwgIj8fNPQ.jpg",
+        "originalPrice": 315,
+        "koboRating": 5,
+        "koboRatingCount": 5,
+        "isbn": "9786263535183",
+        "readmoo": {
+          "rating": 4.4,
+          "ratingCount": 20,
+          "url": "https://readmoo.com/book/210263995000101"
+        },
+        "books": {
+          "rating": 4,
+          "ratingCount": 4,
+          "url": "https://www.books.com.tw/products/E050155555"
+        },
+        "goodreads": {
+          "rating": 3.96,
+          "ratingCount": 77153,
+          "url": "https://www.goodreads.com/book/show/179491365",
+          "enAuthor": "Jesmyn Ward"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B005IQ2D9W"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      },
+      {
+        "date": "06/01",
+        "title": "幸福壽命：光長壽還不夠！四大關鍵翻轉衰退迷思，打造超越健康的人生價值",
+        "originalTitle": "Joyspan: The Art and Science of Thriving in Life's Second Half",
+        "author": "凱莉．柏奈博士Dr. Kerry Burnight",
+        "description": "隨著年齡增長，有些人逐漸失去生命光采，有些人卻依然能夠充滿朝氣，差異的關鍵究竟是什麼？美國最受矚目的老年學家，以心理學提出長壽時代的全新生活指南，帶你破除孤獨與失落，打造真正幸福的下半場。",
+        "url": "https://www.kobo.com/tw/zh/ebook/27_aC9KV9TGeAjMcg0j4bg",
+        "coverUrl": "https://cdn.kobo.com/book-images/57e9930c-23b9-44c7-9ade-4219cc5ab37a/1200/1200/False/27_aC9KV9TGeAjMcg0j4bg.jpg",
+        "originalPrice": 364,
+        "koboRating": null,
+        "koboRatingCount": null,
+        "isbn": "9786267792278",
+        "readmoo": {
+          "rating": 5,
+          "ratingCount": 1,
+          "url": "https://readmoo.com/book/210480934000101"
+        },
+        "books": {
+          "rating": 4.5,
+          "ratingCount": 5,
+          "url": "https://www.books.com.tw/products/E050340214"
+        },
+        "goodreads": {
+          "rating": 3.94,
+          "ratingCount": 1360,
+          "url": "https://www.goodreads.com/book/show/254156577",
+          "enAuthor": "Kerry Burnight"
+        },
+        "amazon": {
+          "rating": null,
+          "ratingCount": null,
+          "url": "https://www.amazon.com/dp/B0DNF11NHW"
+        },
+        "scrapeStatus": {
+          "kobo": "ok",
+          "readmoo": "ok",
+          "books": "ok",
+          "goodreads": "ok",
+          "amazon": "ok"
+        }
+      }
+    ]
+  },
+  {
     "week": 51,
     "books": [
       {
