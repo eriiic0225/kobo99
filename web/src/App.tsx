@@ -1,6 +1,5 @@
 import { Helmet } from 'react-helmet-async'
 import type { WeekEntry, Book } from './types'
-import dealsJson from '../../data/2026-kobo99-deals.json'
 import BookCard from './components/BookCard'
 import { computeWeightedRating } from './utils/rating'
 
@@ -46,7 +45,16 @@ function buildJsonLd(books: Book[], week: number) {
   }
 }
 
-const deals = dealsJson as unknown as WeekEntry[]
+// 讀年份最新的檔案，不用「今年」判斷：1 月初當週書單可能還在去年的檔案裡
+const dealFiles = import.meta.glob<WeekEntry[]>('../../data/*-kobo99-deals.json', { eager: true, import: 'default' })
+const latestFile = Object.keys(dealFiles).sort().at(-1)!
+const deals = dealFiles[latestFile]
+const dataYear = Number(latestFile.match(/(\d{4})-kobo99-deals/)![1])
+
+// 年底最後一週會跨年：該週 1 月的日期屬於檔案年份的隔年
+function saleYear(book: Book, week: number): number {
+  return week >= 52 && Number(book.date.split('/')[0]) === 1 ? dataYear + 1 : dataYear
+}
 
 export default function App() {
   const latest = deals[0]
@@ -96,7 +104,7 @@ export default function App() {
           const todayBooks = latest.books.filter((b) => {
             const [m, d] = b.date.split('/').map(Number)
             const now = new Date()
-            return now.getFullYear() === 2026 && now.getMonth() + 1 === m && now.getDate() === d
+            return now.getFullYear() === saleYear(b, latest.week) && now.getMonth() + 1 === m && now.getDate() === d
           })
           const otherBooks = latest.books.filter((b) => !todayBooks.includes(b))
 
@@ -109,7 +117,7 @@ export default function App() {
                       key={book.url}
                       className={todayBooks.length === 1 ? 'lg:col-span-2' : 'flex'}
                     >
-                      <BookCard book={book} year={2026} />
+                      <BookCard book={book} year={saleYear(book, latest.week)} />
                     </div>
                   ))}
                 </div>
@@ -117,7 +125,7 @@ export default function App() {
               {otherBooks.length > 0 && (
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   {otherBooks.map((book) => (
-                    <BookCard key={book.url} book={book} year={2026} />
+                    <BookCard key={book.url} book={book} year={saleYear(book, latest.week)} />
                   ))}
                 </div>
               )}
