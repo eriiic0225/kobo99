@@ -10,7 +10,7 @@ import { scrapeBooksSearchPage, scrapeBooksBookPage } from './booklife.js';
 import { scrapeGoodreads } from './goodreads.js';
 import { scrapeAmazon } from './amazon.js';
 import { mergeWeek } from './merge.js';
-import { sleep, isEnglishBook, extractEnglishName } from './utils.js';
+import { sleep, isEnglishBook, extractEnglishName, fixSwappedDate } from './utils.js';
 import type { Book, WeekEntry, ScrapeStatusValue } from './types.js';
 
 // 告訴 Playwright 啟用 Stealth 插件
@@ -262,7 +262,7 @@ async function main() {
           : null;
 
         weekBooks.push({
-          date: e.date,
+          date: fixSwappedDate(e.date, year, week),
           title: book.title,
           originalTitle: book.originalTitle,
           author: book.author,

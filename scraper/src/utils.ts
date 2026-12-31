@@ -79,3 +79,23 @@ export function findBestCandidate(targetTitle: string, candidates: Candidate[], 
 
   return bestHref;
 }
+
+/**
+ * Kobo blog 偶爾把日期寫成「日/月」（例：2026-W53 的 1/2 寫成 02/01）。
+ * 書單固定是該 ISO 週的週四起算 7 天：原日期不在範圍內、對調後才在範圍內時，才對調。
+ */
+export function fixSwappedDate(date: string, year: number, week: number): string {
+  const [a, b] = date.split('/');
+  if (!a || !b) return date;
+
+  // 1/4 必在 ISO 第 1 週，由此推出該週週四
+  const jan4 = new Date(year, 0, 4);
+  const thursday = 4 - ((jan4.getDay() + 6) % 7) + 3 + (week - 1) * 7;
+  const saleDays = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(year, 0, thursday + i);
+    return `${d.getMonth() + 1}/${d.getDate()}`;
+  });
+
+  const inWeek = (m: string, d: string) => saleDays.includes(`${Number(m)}/${Number(d)}`);
+  return !inWeek(a, b) && inWeek(b, a) ? `${b}/${a}` : date;
+}
